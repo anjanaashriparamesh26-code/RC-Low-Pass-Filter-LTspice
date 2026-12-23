@@ -1,0 +1,8 @@
+*
+V1 N001 0 SINE(0 1 1k) AC 1
+R1 Vout N001 1k
+C1 Vout 0 100nF
+* .ac dec 100 10 100k
+.tran 10m
+.backanno
+.end
